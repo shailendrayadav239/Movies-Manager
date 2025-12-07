@@ -1,0 +1,52 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Inception",
+      "genre": "Sci-Fi",
+      "year": 2010
+    },
+    {
+      "id": "2",
+      "title": "Pulp Fiction",
+      "genre": "Crime",
+      "year": 1994
+    },
+    {
+      "id": "3",
+      "title": "Dune",
+      "genre": "Sci-Fi",
+      "year": 2021
+    },
+    {
+      "id": "4",
+      "title": "RRR",
+      "genre": "War",
+      "year": 2023
+    },
+    {
+      "id": "5",
+      "title": "KGF",
+      "genre": "Action",
+      "year": 2022
+    },
+    {
+      "title": "The Family man",
+      "year": 2025,
+      "genre": "Love and War",
+      "id": "7e04"
+    },
+    {
+      "id": "fbac",
+      "title": "Animal",
+      "genre": "Love and Action",
+      "year": 2024
+    },
+    {
+      "id": "45df",
+      "title": "Stranger things",
+      "genre": "Sci-Fic",
+      "year": 2025
+    }
+  ]
+}
